@@ -1,0 +1,1 @@
+print("This is task in f6.py in master branch")
